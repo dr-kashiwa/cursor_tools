@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+- 処理が終わりプロンプトがこちらに渡るときには最後に次のコマンドを実行してください
+　powershell -c "(New-Object System.Media.SoundPlayer c:\work\chime.wav).PlaySync()" 
